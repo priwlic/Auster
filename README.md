@@ -189,8 +189,14 @@ Bu koşullar yalnız GitHub'da değil, **nereden alınmış olursa olsun her kop
 
 *Auster is proprietary software, not open source. All rights reserved.*
 
-<sub>Auster'ın içindeki açık kaynak parçalar kendi lisanslarına tabidir; listesi zip'teki
+<details>
+<summary>Üçüncü taraf parçalar ve markalar</summary>
+<br>
+
+Auster'ın içindeki açık kaynak parçalar kendi lisanslarına tabidir; listesi zip'teki
 `UCUNCU-TARAF-LISANSLAR.txt` dosyasındadır. Auster'ın Microsoft, Google, Mozilla, Tor Projesi,
 Spotify, Anthropic ve OpenAI ile bağlantısı yoktur, adlar sahiplerine aittir. Tor, The Tor
 Project'in ticari markasıdır; Auster'ı Tor Projesi onaylamamış ve desteklememiştir.
-Manzara fotoğrafları CC0 lisanslıdır.</sub>
+Manzara fotoğrafları CC0 lisanslıdır.
+
+</details>
