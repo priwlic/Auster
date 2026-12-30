@@ -19,8 +19,8 @@ Windows 10 ve 11 (64 bit) · Ücretsiz · Türkçe
 
 <br>
 
-<img src="gorseller/pencere.webp" alt="Auster'ın ana sayfası: saat, hava durumu, arama kutusu ve sol çubuk" width="100%">
-<p align="center"><sub>Ana sayfanın örnek görünümü. Rengi ve manzarayı sen seçersin.</sub></p>
+<img src="gorseller/pencere.webp" alt="Auster'ın ana sayfası: saat, hava durumu, arama kutusu ve hızlı erişim" width="100%">
+<p align="center"><sub>Auster 0.23'ten ekran görüntüsü. Rengi ve manzarayı sen seçersin.</sub></p>
 
 ## Özellikler
 
@@ -81,6 +81,27 @@ Chrome Web Mağazası'ndaki uzantıları ekleyebilirsin. Çoğu çalışır, hep
 
 ### Kolay geçiş
 Edge, Chrome ve Brave'deki yer imlerini ve geçmişini aktarır. Parolalarına dokunmaz.
+
+</td>
+</tr>
+</table>
+
+### Sekmelerin düzenli
+
+<img src="gorseller/sekme-gruplari.webp" alt="Gezi ve Okul adlı iki sekme grubu olan Auster penceresi" width="100%">
+
+### Kalkan neyi durdurdu, gör
+
+<table>
+<tr>
+<td width="42%"><img src="gorseller/kalkan.webp" alt="Kalkan paneli: örnek bir sayfada engellenen 6 istek ve adresleri" width="100%"></td>
+<td valign="middle">
+
+Kalkan simgesine basınca o sayfada kaç isteğin, hangi adreslerden durdurulduğunu görürsün.
+
+Bir site düzgün çalışmıyorsa korumayı tek düğmeyle yalnız o sitede kapatabilirsin.
+
+<sub>Görüntüdeki sayfa ve adresler deneme içindir.</sub>
 
 </td>
 </tr>
