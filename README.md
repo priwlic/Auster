@@ -58,9 +58,9 @@ Bakmadığın sekmeler uyutulur, belleği boş yere tutmaz. Tıklayınca yeniden
 <tr>
 <td valign="top">
 
-### Yan paneller
-Claude, Gemini, ChatGPT ve Spotify sitenin yanında açılır. Sol çubuğa kendi sitelerini de
-eklersin.
+### Kendi yan panelin
+Sol çubuktaki **Site ekle** ile istediğin yapay zekâ, müzik ya da yayın sitesini ekle, açık
+sayfanın yanında dursun.
 
 </td>
 <td valign="top">
@@ -194,9 +194,8 @@ Bu koşullar yalnız GitHub'da değil, **nereden alınmış olursa olsun her kop
 <br>
 
 Auster'ın içindeki açık kaynak parçalar kendi lisanslarına tabidir; listesi zip'teki
-`UCUNCU-TARAF-LISANSLAR.txt` dosyasındadır. Auster'ın Microsoft, Google, Mozilla, Tor Projesi,
-Spotify, Anthropic ve OpenAI ile bağlantısı yoktur; adlar ve logolar sahiplerine aittir. Yan
-paneller yalnız bu hizmetlerin kendi sitelerini açar. Tor, The Tor
+`UCUNCU-TARAF-LISANSLAR.txt` dosyasındadır. Auster'ın Microsoft, Google, Mozilla, Tor Projesi
+ve sol çubuğa eklediğin sitelerle bağlantısı yoktur; adlar ve logolar sahiplerine aittir. Tor, The Tor
 Project'in ticari markasıdır; Auster'ı Tor Projesi onaylamamış ve desteklememiştir.
 Manzara fotoğrafları CC0 lisanslıdır.
 
