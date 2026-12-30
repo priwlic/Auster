@@ -1,0 +1,64 @@
+AUSTER KULLANIM LİSANSI
+Telif hakkı (c) 2026 Auster'ın geliştiricisi (GitHub: priwlic). TÜM HAKLARI SAKLIDIR.
+
+AUSTER AÇIK KAYNAK DEĞİLDİR. Kaynak kodu paylaşılmaz. Programın ücretsiz olması ya da
+GitHub'da bulunması, burada açıkça yazmayan hiçbir hakkı vermez. Auster'ı indiren,
+kuran veya kullanan herkes aşağıdaki koşulları kabul etmiş sayılır.
+
+1. Kapsam: bu lisans her yerde geçerlidir
+   Bu koşullar Auster'ın bütün kopyaları için geçerlidir. Kopyanın GitHub'dan, Auster'ın
+   sitesinden, başka bir siteden, bir mesajdan ya da bir diskten gelmiş olması bunu
+   değiştirmez. Program, arayüz tasarımı, metinler, görseller, Auster adı ve logosu
+   üzerindeki bütün haklar, kanunun tanıdığı ölçüde, geliştiriciye aittir.
+
+2. İzin verilenler
+   Auster'ı resmî indirme sayfasından (https://github.com/priwlic/Auster) ücretsiz
+   indirebilir, kendi bilgisayarlarında kişisel ve ticari olmayan amaçla
+   kullanabilirsin. İndirme sayfasının bağlantısını herkesle paylaşabilirsin.
+
+3. İzin verilmeyenler
+   Önceden yazılı izin almadan:
+   a) Auster'ı satamaz, kiralayamaz, başka bir sitede, mağazada ya da programın içinde
+      dağıtamaz veya yeniden yükleyemezsin,
+   b) Auster'ı değiştiremez, ondan türetilmiş bir program yapamaz ya da yayımlayamazsın,
+   c) kaynak koda dönüştüremez, parçalarına ayıramaz, tersine mühendislik yapamazsın,
+   d) adını, logosunu, tasarımını veya metinlerini kendi ürününde kullanamaz, Auster'ı
+      kendi ürünün gibi gösteremezsin,
+   e) telif hakkı ve lisans yazılarını kaldıramaz ya da değiştiremezsin.
+   Kanunun sözleşmeyle kaldırılmasına izin vermediği haklar bunun dışındadır.
+
+4. GitHub sayfası
+   GitHub'ın kendi koşulları, herkese açık bir sayfayı GitHub içinde görüntülemeye ve
+   çatallamaya (fork) izin verir. Bu, Auster üzerinde başka bir hak vermez.
+
+5. Üçüncü taraf parçalar
+   Auster'ın içinde başkalarının açık kaynak parçaları vardır. Bunlar kendi
+   lisanslarına tabidir ve bu metin o lisansların verdiği hakları kısıtlamaz.
+   Liste ve kaynak kodu adresleri UCUNCU-TARAF-LISANSLAR.txt dosyasındadır.
+
+6. Hakların korunması
+   Bu koşullara uymayanın kullanım izni kendiliğinden sona erer ve elindeki bütün
+   kopyaları silmesi gerekir. Geliştirici, nerede olursa olsun izinsiz kopyaların
+   kaldırılmasını isteme ve 5846 sayılı Fikir ve Sanat Eserleri Kanunu ile ilgili diğer
+   kanunlardan ve uluslararası sözleşmelerden doğan bütün haklarını kullanma hakkını
+   saklı tutar. Bir ihlale hemen karşı çıkılmaması, bu haklardan vazgeçildiği anlamına
+   gelmez.
+
+7. Garanti yoktur
+   Auster "olduğu gibi" sunulur. Hatasız ya da kesintisiz çalışacağına dair garanti
+   verilmez. Kanunun izin verdiği ölçüde, kullanımından doğan zararlardan geliştirici
+   sorumlu değildir.
+
+İzin istemek, soru sormak ya da izinsiz bir kopyayı bildirmek için:
+https://github.com/priwlic/Auster/issues
+
+------------------------------------------------------------------------------
+
+ENGLISH SUMMARY
+Auster is proprietary software. It is NOT open source. All rights reserved, everywhere
+and for every copy, no matter where it was obtained. You may download it from the
+official page and use it for personal, non-commercial purposes. Without prior written
+permission you may not sell, rent, redistribute, re-upload, modify, decompile or reverse
+engineer it, or use its name, logo, design or texts, except where the law does not allow
+this restriction. Third-party components remain under their own licenses. No warranty.
+The Turkish text prevails.

@@ -1,1 +1,196 @@
-# Boreas
+<div align="center">
+
+<img src="gorseller/kapak.png" alt="Auster: Windows için cam görünümlü, sade bir web tarayıcısı" width="100%">
+
+<br><br>
+
+<a href="https://github.com/priwlic/Auster/releases/latest/download/Auster.zip"><img src="gorseller/indir.png" alt="Windows için indir" width="255"></a>
+
+Windows 10 ve 11 (64 bit) · Ücretsiz · Türkçe
+
+[Özellikler](#özellikler) · [Kurulum](#kurulum) · [Gizlilik](#gizlilik) · [Sorular](#sorular) · [Lisans](#lisans)
+
+</div>
+
+> [!IMPORTANT]
+> **Auster açık kaynak değildir. Tüm hakları saklıdır.** Ücretsiz indirip kendi bilgisayarında
+> kullanabilirsin. Kopyalamak, değiştirmek, satmak ya da başka yerde dağıtmak yasaktır.
+> Ayrıntılar [lisansta](LICENSE).
+
+<br>
+
+<img src="gorseller/pencere.webp" alt="Auster'ın ana sayfası: saat, hava durumu, arama kutusu ve sol çubuk" width="100%">
+<p align="center"><sub>Ana sayfanın örnek görünümü. Rengi ve manzarayı sen seçersin.</sub></p>
+
+## Özellikler
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+### Reklam ve takipçi engelleme
+Bilinen reklam ve takip adresleri sayfa yüklenirken durdurulur, YouTube reklamları da
+ayıklanır. Bir site bozulursa kalkanı yalnız orada kapatırsın.
+
+</td>
+<td width="50%" valign="top">
+
+### Bilgisayarında çeviri
+Sayfalar kendi bilgisayarında çevrilir, metin hiçbir yere gönderilmez. Dil paketi ilk
+kullanımda sana sorularak iner.
+
+</td>
+</tr>
+<tr>
+<td valign="top">
+
+### Sekme grupları
+Sekmeyi ötekinin üstüne bırak, grup olsun. Aşağı çek, ayrı pencere olsun.
+
+</td>
+<td valign="top">
+
+### Uyuyan sekmeler
+Bakmadığın sekmeler uyutulur, belleği boş yere tutmaz. Tıklayınca yeniden açılır.
+
+</td>
+</tr>
+<tr>
+<td valign="top">
+
+### Yan paneller
+Claude, Gemini, ChatGPT ve Spotify sitenin yanında açılır. Sol çubuğa kendi sitelerini de
+eklersin.
+
+</td>
+<td valign="top">
+
+### Gizli ve Tor penceresi
+Gizli pencere kapanınca izleri silinir. Tor penceresinde bağlantın Tor ağından geçer.
+
+</td>
+</tr>
+<tr>
+<td valign="top">
+
+### Uzantılar
+Chrome Web Mağazası'ndaki uzantıları ekleyebilirsin. Çoğu çalışır, hepsi değil.
+
+</td>
+<td valign="top">
+
+### Kolay geçiş
+Edge, Chrome ve Brave'deki yer imlerini ve geçmişini aktarır. Parolalarına dokunmaz.
+
+</td>
+</tr>
+</table>
+
+### Camı kendine göre ayarla
+
+Koyu ya da açık tema, istediğin renk, camın saydamlığı, bulanıklığı ve parlaması. Hepsi
+Ayarlar'da, tek ekranda.
+
+<p align="center"><img src="gorseller/gorunum-ayarlari.webp" alt="Ayarlar'da tema, renk ve cam görünümü seçenekleri" width="85%"></p>
+
+## Kurulum
+
+1. [**Auster.zip**](https://github.com/priwlic/Auster/releases/latest/download/Auster.zip) dosyasını indir.
+2. Zip'e sağ tıkla, **Tümünü ayıkla** de. Klasörü kalıcı bir yere koy, Auster oradan çalışır.
+3. **Auster.exe** dosyasını aç, rengini seç ve yer imlerini aktar.
+
+> [!NOTE]
+> **Windows "kişisel bilgisayarınızı korudu" derse:** Auster yeni bir program ve henüz ücretli
+> bir imza sertifikası yok, bu yüzden uyarı çıkabilir. Dosyayı bu sayfadan indirdiysen
+> **Ek bilgi**, ardından **Yine de çalıştır** de. Başka bir yerden indirdiysen açma.
+
+Yeni sürüm çıktığında Auster sana haber verir. Eski sürümler ve değişiklikler
+[sürümler sayfasında](https://github.com/priwlic/Auster/releases) durur.
+
+## Gizlilik
+
+**Auster veri toplamaz.** Geçmişin, yer imlerin ve ayarların kendi bilgisayarında,
+`%LOCALAPPDATA%\Auster` klasöründe durur. Bazı özellikler çalışmak için internete bağlanır:
+
+<details>
+<summary><b>Hangi özellik nereye bağlanır?</b></summary>
+<br>
+
+| Özellik | Nereye bağlanır |
+|---|---|
+| Arama önerileri | Yazdığın metin, seçtiğin arama motoruna gider. Ayarlardan kapatılır. |
+| Reklam engelleme | Filtre listeleri easylist.to adresinden iner. Gezdiğin siteler gönderilmez. |
+| Hava durumu | Yalnız şehir seçersen o şehrin konumu Open-Meteo'ya gider. |
+| Çeviri | Dil paketi Mozilla'nın sunucusundan iner. |
+| Tor penceresi | Tor paketi, Tor Projesi'nin sunucusundan iner ve imzası denetlenir. |
+| Güncelleme denetimi | Günde bir kez bu GitHub sayfasında yeni sürüm var mı diye bakar. |
+| Google ile yedekleme | İsteğe bağlıdır. Yedek kendi Google Drive'ında durur. |
+| Zararlı site koruması | Microsoft'un korumasıdır, denetim için Microsoft'a bilgi gönderebilir. |
+
+</details>
+
+Tor penceresi kimliğini tamamen gizlemez. Yüksek gizlilik gerekiyorsa
+[Tor Browser](https://www.torproject.org) kullan.
+
+## Sorular
+
+<details>
+<summary><b>Kaynak kodu açık mı?</b></summary>
+<br>
+
+Hayır. Auster kapalı kaynaklıdır, bu sayfada yalnız program ve tanıtımı bulunur. GitHub'da
+durması onu açık kaynak yapmaz.
+
+</details>
+
+<details>
+<summary><b>Auster açılmıyor, ne yapmalıyım?</b></summary>
+<br>
+
+Auster sayfaları Microsoft'un WebView2 bileşeniyle gösterir. Windows 11'de hazır gelir.
+Windows 10'da eksikse
+[Microsoft'un sayfasından](https://developer.microsoft.com/microsoft-edge/webview2/) kurabilirsin.
+
+</details>
+
+<details>
+<summary><b>Mac, Linux ya da telefonda çalışır mı?</b></summary>
+<br>
+
+Şimdilik hayır, yalnız Windows 10 ve 11'de çalışır.
+
+</details>
+
+<details>
+<summary><b>Bilinen eksikler neler?</b></summary>
+<br>
+
+- Google ile yedekleme şimdilik yalnız davet edilen hesaplarda çalışır.
+- Her reklam engellenemez. YouTube videoları birkaç saniye geç başlayabilir.
+- Uzantılar kendiliğinden güncellenmez.
+
+</details>
+
+Hata bulursan ya da bir isteğin varsa [buraya yaz](https://github.com/priwlic/Auster/issues).
+
+## Lisans
+
+**Telif hakkı © 2026 Auster'ın geliştiricisi (priwlic). Tüm hakları saklıdır.**
+
+| Serbest | Yazılı izin olmadan yasak |
+|---|---|
+| Resmî sayfadan ücretsiz indirmek | Satmak, kiralamak |
+| Kendi bilgisayarında kişisel olarak kullanmak | Başka sitede, mağazada ya da programda dağıtmak |
+| Bu sayfanın bağlantısını paylaşmak | Değiştirmek, tersine mühendislik yapmak |
+| | Adını, logosunu ve tasarımını kullanmak |
+
+Bu koşullar yalnız GitHub'da değil, **nereden alınmış olursa olsun her kopya için** geçerlidir.
+İzinsiz kullanımlarda yasal haklar saklıdır. Tam metin: [LICENSE](LICENSE).
+
+*Auster is proprietary software, not open source. All rights reserved.*
+
+<sub>Auster'ın içindeki açık kaynak parçalar kendi lisanslarına tabidir; listesi zip'teki
+`UCUNCU-TARAF-LISANSLAR.txt` dosyasındadır. Auster'ın Microsoft, Google, Mozilla, Tor Projesi,
+Spotify, Anthropic ve OpenAI ile bağlantısı yoktur, adlar sahiplerine aittir. Tor, The Tor
+Project'in ticari markasıdır; Auster'ı Tor Projesi onaylamamış ve desteklememiştir.
+Manzara fotoğrafları CC0 lisanslıdır.</sub>
