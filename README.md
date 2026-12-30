@@ -8,7 +8,7 @@
 
 Windows 10 ve 11 (64 bit) · Ücretsiz · Türkçe
 
-[Özellikler](#özellikler) · [Kurulum](#kurulum) · [Gizlilik](#gizlilik) · [Sorular](#sorular) · [Lisans](#lisans)
+[Özellikler](#özellikler) · [Teknoloji](#teknoloji) · [Kurulum](#kurulum) · [Gizlilik](#gizlilik) · [Sorular](#sorular) · [Lisans](#lisans)
 
 </div>
 
@@ -93,6 +93,28 @@ Ayarlar'da, tek ekranda.
 
 <p align="center"><img src="gorseller/gorunum-ayarlari.webp" alt="Ayarlar'da tema, renk ve cam görünümü seçenekleri" width="85%"></p>
 
+## Teknoloji
+
+Auster'ın çekirdeği Rust ile yazıldı. Arayüzü, hazır bir arayüz kütüphanesi kullanmadan
+HTML, CSS ve JavaScript ile hazırlandı.
+
+<img src="gorseller/diller.png" alt="Kodun dillere göre dağılımı: Rust yüzde 66, JavaScript yüzde 23, CSS yüzde 8, HTML yüzde 3" width="100%">
+
+| Bölüm | Kullandığımız |
+|---|---|
+| Çekirdek | **Rust** (2024 sürümü): sekmeler, pencereler, veriler, indirmeler ve güvenlik |
+| Arayüz | **HTML, CSS, JavaScript**: araç çubuğu, ana sayfa, ayarlar ve cam görünümü |
+| Sayfa motoru | **Microsoft Edge WebView2** (Chromium tabanlı), wry ve tao ile |
+| Reklam engelleme | Brave'in açık kaynak **adblock-rust** motoru ve EasyList filtreleri |
+| Çeviri | Mozilla'nın çeviri modelleri ve **WebAssembly** olarak çalışan **Bergamot** motoru |
+| Tor penceresi | Tor Projesi'nin imzası denetlenen resmî **Tor** paketi |
+| Windows uyumu | Doğrudan **Windows API**: görev çubuğu, medya tuşları, varsayılan tarayıcı |
+
+<sub>Oranlar dosya boyutuna göre yaklaşıktır, hazır parçalar sayılmamıştır.</sub>
+
+Adı geçen açık kaynak parçalar kendi lisanslarıyla kullanılır. Auster'ın kendi kodu kapalıdır
+ve bu sayfada paylaşılmaz.
+
 ## Kurulum
 
 1. [**Auster.zip**](https://github.com/priwlic/Auster/releases/latest/download/Auster.zip) dosyasını indir.
@@ -132,6 +154,12 @@ Yeni sürüm çıktığında Auster sana haber verir. Eski sürümler ve değiş
 Tor penceresi kimliğini tamamen gizlemez. Yüksek gizlilik gerekiyorsa
 [Tor Browser](https://www.torproject.org) kullan.
 
+## Okullar ve kurumlar
+
+Auster'ın arayüzü Türkçedir, hesap açmadan kullanılır ve kullanım verisi toplamaz. Okul,
+kamu kurumu ya da şirket bilgisayarlarına kurulum geliştiricinin **yazılı izniyle** yapılır.
+İzin ve görüşme için [buraya yaz](https://github.com/priwlic/Auster/issues).
+
 ## Sorular
 
 <details>
@@ -157,7 +185,8 @@ Windows 10'da eksikse
 <summary><b>Mac, Linux ya da telefonda çalışır mı?</b></summary>
 <br>
 
-Şimdilik hayır, yalnız Windows 10 ve 11'de çalışır.
+Şu an yalnız Windows 10 ve 11'de çalışır. Linux sürümü üzerinde çalışılıyor, henüz
+indirilemez. Mac ve telefon sürümü yok.
 
 </details>
 
@@ -181,7 +210,8 @@ Hata bulursan ya da bir isteğin varsa [buraya yaz](https://github.com/priwlic/A
 |---|---|
 | Resmî sayfadan ücretsiz indirmek | Satmak, kiralamak |
 | Kendi bilgisayarında kişisel olarak kullanmak | Başka sitede, mağazada ya da programda dağıtmak |
-| Bu sayfanın bağlantısını paylaşmak | Değiştirmek, tersine mühendislik yapmak |
+| Bu sayfanın bağlantısını paylaşmak | Okul, kurum ya da şirket bilgisayarlarına kurmak |
+| | Değiştirmek, tersine mühendislik yapmak |
 | | Adını, logosunu ve tasarımını kullanmak |
 
 Bu koşullar yalnız GitHub'da değil, **nereden alınmış olursa olsun her kopya için** geçerlidir.
