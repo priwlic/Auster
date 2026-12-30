@@ -195,7 +195,8 @@ Bu koşullar yalnız GitHub'da değil, **nereden alınmış olursa olsun her kop
 
 Auster'ın içindeki açık kaynak parçalar kendi lisanslarına tabidir; listesi zip'teki
 `UCUNCU-TARAF-LISANSLAR.txt` dosyasındadır. Auster'ın Microsoft, Google, Mozilla, Tor Projesi,
-Spotify, Anthropic ve OpenAI ile bağlantısı yoktur, adlar sahiplerine aittir. Tor, The Tor
+Spotify, Anthropic ve OpenAI ile bağlantısı yoktur; adlar ve logolar sahiplerine aittir. Yan
+paneller yalnız bu hizmetlerin kendi sitelerini açar. Tor, The Tor
 Project'in ticari markasıdır; Auster'ı Tor Projesi onaylamamış ve desteklememiştir.
 Manzara fotoğrafları CC0 lisanslıdır.
 
