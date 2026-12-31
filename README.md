@@ -20,7 +20,7 @@ Windows 10 ve 11 (64 bit) · Ücretsiz · Türkçe
 <br>
 
 <img src="gorseller/pencere.webp" alt="Auster'ın ana sayfası: saat, hava durumu, arama kutusu ve hızlı erişim" width="100%">
-<p align="center"><sub>Auster 0.23'ten ekran görüntüsü. Rengi ve manzarayı sen seçersin.</sub></p>
+<p align="center"><sub>Auster'dan ekran görüntüsü. Rengi ve manzarayı sen seçersin.</sub></p>
 
 ## Özellikler
 
