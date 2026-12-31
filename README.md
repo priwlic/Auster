@@ -86,6 +86,51 @@ Edge, Chrome ve Brave'deki yer imlerini ve geçmişini aktarır. Parolalarına d
 </tr>
 </table>
 
+## Son eklenenler
+
+<table>
+<tr>
+<td width="33%" valign="top">
+
+### Odak modu
+Süresiz, 25 ya da 45 dakika. Seçtiğin siteler açılmaz, bildirimler susar. **F9** ile de
+açılıp kapanır.
+
+<img src="gorseller/odak-modu.webp" alt="Odak modu paneli: süre seçimi ve kapalı kalacak siteler" width="100%">
+
+</td>
+<td width="33%" valign="top">
+
+### Telefona gönder
+Açık sayfanın karekodunu telefonunla okut, sayfa telefonunda açılsın. Karekod kendi
+bilgisayarında üretilir.
+
+<img src="gorseller/telefona-gonder.webp" alt="Telefona gönder paneli ve karekod" width="100%">
+
+</td>
+<td width="33%" valign="top">
+
+### RAM göstergesi
+Auster'ın ne kadar bellek kullandığını gör. **RAM temizle** sekmeleri kapatmadan uyutur;
+kazanç çoğu zaman küçüktür.
+
+<img src="gorseller/ram.webp" alt="Bellek paneli: gösterge, RAM temizle düğmesi ve boşalan miktar" width="100%">
+
+</td>
+</tr>
+</table>
+
+| Özellik | Ne işe yarar |
+|---|---|
+| **Oyun modu** | Üç nokta menüsünden açılır. Arkadaki sekmeleri uyutur, geçişleri ve canlı ana sayfayı kapatır. |
+| **Yan yana iki sayfa** | Bir yanda soru, öteki yanda cevap ya da kaynak açık durur. |
+| **Canlı ana sayfa** | Ana sayfada yağmur ve akşam renkleri. İlini sen seçersin, konumun istenmez. |
+| **Adres çubuğunda hesap** | İşlem, birim ve döviz çevirisini yazarken görürsün. |
+| **Çerez ve takip** | Çerez uyarılarını reddetmeyi dener, bağlantılardaki takip kodlarını siler. Her sitede işlemez. |
+| **Bağlantıya göz at** | **Shift** ile tıkla, sayfadan ayrılmadan önizle. |
+| **Küçük video penceresi** | Videoya sağ tıkla, ayrı bir küçük pencereye al. |
+| **Sekme sesi** | Ses çalan sekmeye sağ tıkla, sustur ya da sesini kıs. |
+
 ### Sekmelerin düzenli
 
 <img src="gorseller/sekme-gruplari.webp" alt="Gezi ve Okul adlı iki sekme grubu olan Auster penceresi" width="100%">
@@ -163,7 +208,9 @@ Yeni sürüm çıktığında Auster sana haber verir. Eski sürümler ve değiş
 |---|---|
 | Arama önerileri | Yazdığın metin, seçtiğin arama motoruna gider. Ayarlardan kapatılır. |
 | Reklam engelleme | Filtre listeleri easylist.to adresinden iner. Gezdiğin siteler gönderilmez. |
-| Hava durumu | Yalnız şehir seçersen o şehrin konumu Open-Meteo'ya gider. |
+| Hava durumu | Yalnız il seçersen o ilin yaklaşık koordinatı MET Norway'e gider (veri: CC BY 4.0). |
+| Döviz kurları | Adres çubuğunda döviz çevirince kur listesi Avrupa Merkez Bankası'ndan iner. Yazdığın gönderilmez. |
+| Haberler | Başta kapalıdır. Açarsan başlıklar NTV ve BBC News Türkçe'den gelir. |
 | Çeviri | Dil paketi Mozilla'nın sunucusundan iner. |
 | Tor penceresi | Tor paketi, Tor Projesi'nin sunucusundan iner ve imzası denetlenir. |
 | Güncelleme denetimi | Günde bir kez bu GitHub sayfasında yeni sürüm var mı diye bakar. |
@@ -179,7 +226,7 @@ Tor penceresi kimliğini tamamen gizlemez. Yüksek gizlilik gerekiyorsa
 
 Auster'ın arayüzü Türkçedir, hesap açmadan kullanılır ve kullanım verisi toplamaz. Okul,
 kamu kurumu ya da şirket bilgisayarlarına kurulum geliştiricinin **yazılı izniyle** yapılır.
-İzin ve görüşme için [buraya yaz](https://github.com/priwlic/Auster/issues).
+İzin ve görüşme için [austerbrowser@gmail.com](mailto:austerbrowser@gmail.com) adresine yaz.
 
 ## Sorular
 
@@ -221,7 +268,8 @@ indirilemez. Mac ve telefon sürümü yok.
 
 </details>
 
-Hata bulursan ya da bir isteğin varsa [buraya yaz](https://github.com/priwlic/Auster/issues).
+Hata bulursan ya da bir isteğin varsa [buraya yaz](https://github.com/priwlic/Auster/issues) ya da
+[austerbrowser@gmail.com](mailto:austerbrowser@gmail.com) adresine e-posta gönder.
 
 ## Lisans
 
