@@ -190,16 +190,15 @@ closed and is not shared here.
 > signing certificate yet, so this warning can appear. If you downloaded the file from this
 > page, choose **More info**, then **Run anyway**. If you got it anywhere else, do not open it.
 
-**Check your download.** The SHA-256 of `AusterSetup.exe` 0.27.2 is:
+**Check your download.** The SHA-256 of `AusterSetup.exe` 0.28.0 is:
 
 ```
-b5fae9f902a8eb54ecec1af562f70c71ccdc0c5d2bc13bffea002e26f3917b60
+706c6f30ab37a881b621c065206215e9e01b683453f73a2a7fdec281864c89e5
 ```
 
 In PowerShell: `Get-FileHash AusterSetup.exe`
 
-The installer is not code signed, so some antivirus programs may flag it. See the current result in
-[the VirusTotal report](https://www.virustotal.com/gui/file/b5fae9f902a8eb54ecec1af562f70c71ccdc0c5d2bc13bffea002e26f3917b60).
+The installer is not code signed, so some antivirus programs may flag it.
 
 Auster tells you when a new version is out. Older versions and changes are on the
 [releases page](https://github.com/priwlic/Auster/releases).
@@ -222,7 +221,7 @@ in `%LOCALAPPDATA%\Auster`. Some features need the internet to work:
 | News | Off by default. If you turn it on, headlines come from NTV and BBC News Turkish. |
 | Translation | The language pack is downloaded from Mozilla's servers. |
 | Tor window | The Tor package is downloaded from the Tor Project and its signature is checked. |
-| Update check | Once a day, checks this GitHub page for a new version. |
+| Updates | Once a day, checks this GitHub page for a new version. Updates are downloaded from GitHub and their signature is checked. |
 | Harmful site protection | Microsoft's protection; it may send information to Microsoft to check a site. |
 
 </details>
